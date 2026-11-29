@@ -1,0 +1,700 @@
+{
+  "price_raw_histogram": [
+    {
+      "left": 29999.0,
+      "right": 445415.7083333333,
+      "count": 3136
+    },
+    {
+      "left": 445415.7083333333,
+      "right": 860832.4166666666,
+      "count": 2040
+    },
+    {
+      "left": 860832.4166666666,
+      "right": 1276249.125,
+      "count": 395
+    },
+    {
+      "left": 1276249.125,
+      "right": 1691665.8333333333,
+      "count": 109
+    },
+    {
+      "left": 1691665.8333333333,
+      "right": 2107082.5416666665,
+      "count": 67
+    },
+    {
+      "left": 2107082.5416666665,
+      "right": 2522499.25,
+      "count": 19
+    },
+    {
+      "left": 2522499.25,
+      "right": 2937915.958333333,
+      "count": 21
+    },
+    {
+      "left": 2937915.958333333,
+      "right": 3353332.6666666665,
+      "count": 20
+    },
+    {
+      "left": 3353332.6666666665,
+      "right": 3768749.375,
+      "count": 5
+    },
+    {
+      "left": 3768749.375,
+      "right": 4184166.083333333,
+      "count": 7
+    },
+    {
+      "left": 4184166.083333333,
+      "right": 4599582.791666666,
+      "count": 1
+    },
+    {
+      "left": 4599582.791666666,
+      "right": 5014999.5,
+      "count": 2
+    },
+    {
+      "left": 5014999.5,
+      "right": 5430416.208333333,
+      "count": 3
+    },
+    {
+      "left": 5430416.208333333,
+      "right": 5845832.916666666,
+      "count": 6
+    },
+    {
+      "left": 5845832.916666666,
+      "right": 6261249.625,
+      "count": 6
+    },
+    {
+      "left": 6261249.625,
+      "right": 6676666.333333333,
+      "count": 1
+    },
+    {
+      "left": 6676666.333333333,
+      "right": 7092083.041666666,
+      "count": 0
+    },
+    {
+      "left": 7092083.041666666,
+      "right": 7507499.75,
+      "count": 1
+    },
+    {
+      "left": 7507499.75,
+      "right": 7922916.458333333,
+      "count": 0
+    },
+    {
+      "left": 7922916.458333333,
+      "right": 8338333.166666666,
+      "count": 0
+    },
+    {
+      "left": 8338333.166666666,
+      "right": 8753749.875,
+      "count": 0
+    },
+    {
+      "left": 8753749.875,
+      "right": 9169166.583333332,
+      "count": 0
+    },
+    {
+      "left": 9169166.583333332,
+      "right": 9584583.291666666,
+      "count": 0
+    },
+    {
+      "left": 9584583.291666666,
+      "right": 10000000.0,
+      "count": 1
+    }
+  ],
+  "price_log_histogram": [
+    {
+      "left": 10.308952660644293,
+      "right": 10.551000289407376,
+      "count": 7
+    },
+    {
+      "left": 10.551000289407376,
+      "right": 10.793047918170462,
+      "count": 31
+    },
+    {
+      "left": 10.793047918170462,
+      "right": 11.035095546933546,
+      "count": 50
+    },
+    {
+      "left": 11.035095546933546,
+      "right": 11.27714317569663,
+      "count": 66
+    },
+    {
+      "left": 11.27714317569663,
+      "right": 11.519190804459715,
+      "count": 148
+    },
+    {
+      "left": 11.519190804459715,
+      "right": 11.761238433222799,
+      "count": 153
+    },
+    {
+      "left": 11.761238433222799,
+      "right": 12.003286061985882,
+      "count": 301
+    },
+    {
+      "left": 12.003286061985882,
+      "right": 12.245333690748966,
+      "count": 376
+    },
+    {
+      "left": 12.245333690748966,
+      "right": 12.487381319512052,
+      "count": 526
+    },
+    {
+      "left": 12.487381319512052,
+      "right": 12.729428948275135,
+      "count": 654
+    },
+    {
+      "left": 12.729428948275135,
+      "right": 12.971476577038219,
+      "count": 746
+    },
+    {
+      "left": 12.971476577038219,
+      "right": 13.213524205801303,
+      "count": 736
+    },
+    {
+      "left": 13.213524205801303,
+      "right": 13.455571834564388,
+      "count": 845
+    },
+    {
+      "left": 13.455571834564388,
+      "right": 13.697619463327472,
+      "count": 566
+    },
+    {
+      "left": 13.697619463327472,
+      "right": 13.939667092090556,
+      "count": 299
+    },
+    {
+      "left": 13.939667092090556,
+      "right": 14.181714720853641,
+      "count": 106
+    },
+    {
+      "left": 14.181714720853641,
+      "right": 14.423762349616725,
+      "count": 98
+    },
+    {
+      "left": 14.423762349616725,
+      "right": 14.665809978379809,
+      "count": 50
+    },
+    {
+      "left": 14.665809978379809,
+      "right": 14.907857607142894,
+      "count": 32
+    },
+    {
+      "left": 14.907857607142894,
+      "right": 15.149905235905978,
+      "count": 23
+    },
+    {
+      "left": 15.149905235905978,
+      "right": 15.391952864669062,
+      "count": 9
+    },
+    {
+      "left": 15.391952864669062,
+      "right": 15.634000493432147,
+      "count": 14
+    },
+    {
+      "left": 15.634000493432147,
+      "right": 15.87604812219523,
+      "count": 3
+    },
+    {
+      "left": 15.87604812219523,
+      "right": 16.118095750958314,
+      "count": 1
+    }
+  ],
+  "price_by_year": [
+    {
+      "year": 1997,
+      "median": 58500.0,
+      "count": 10
+    },
+    {
+      "year": 1999,
+      "median": 70000.0,
+      "count": 12
+    },
+    {
+      "year": 2000,
+      "median": 86000.0,
+      "count": 19
+    },
+    {
+      "year": 2002,
+      "median": 78000.0,
+      "count": 22
+    },
+    {
+      "year": 2003,
+      "median": 70000.0,
+      "count": 38
+    },
+    {
+      "year": 2004,
+      "median": 85000.0,
+      "count": 48
+    },
+    {
+      "year": 2005,
+      "median": 105000.0,
+      "count": 80
+    },
+    {
+      "year": 2006,
+      "median": 135000.0,
+      "count": 100
+    },
+    {
+      "year": 2007,
+      "median": 150000.0,
+      "count": 155
+    },
+    {
+      "year": 2008,
+      "median": 175000.0,
+      "count": 179
+    },
+    {
+      "year": 2009,
+      "median": 180000.0,
+      "count": 196
+    },
+    {
+      "year": 2010,
+      "median": 225000.0,
+      "count": 322
+    },
+    {
+      "year": 2011,
+      "median": 254999.0,
+      "count": 461
+    },
+    {
+      "year": 2012,
+      "median": 300000.0,
+      "count": 507
+    },
+    {
+      "year": 2013,
+      "median": 399500.0,
+      "count": 478
+    },
+    {
+      "year": 2014,
+      "median": 455000.0,
+      "count": 480
+    },
+    {
+      "year": 2015,
+      "median": 525000.0,
+      "count": 568
+    },
+    {
+      "year": 2016,
+      "median": 550000.0,
+      "count": 596
+    },
+    {
+      "year": 2017,
+      "median": 620000.0,
+      "count": 666
+    },
+    {
+      "year": 2018,
+      "median": 700000.0,
+      "count": 522
+    },
+    {
+      "year": 2019,
+      "median": 700000.0,
+      "count": 298
+    },
+    {
+      "year": 2020,
+      "median": 579000.0,
+      "count": 58
+    }
+  ],
+  "families_by_make": {
+    "Maruti": [
+      {
+        "family": "Maruti Swift",
+        "count": 558
+      },
+      {
+        "family": "Maruti Alto",
+        "count": 316
+      },
+      {
+        "family": "Maruti Wagon",
+        "count": 205
+      },
+      {
+        "family": "Maruti Ertiga",
+        "count": 113
+      },
+      {
+        "family": "Maruti 800",
+        "count": 70
+      },
+      {
+        "family": "Maruti Ritz",
+        "count": 66
+      },
+      {
+        "family": "Maruti Baleno",
+        "count": 66
+      },
+      {
+        "family": "Maruti Vitara",
+        "count": 61
+      }
+    ],
+    "Hyundai": [
+      {
+        "family": "Hyundai i20",
+        "count": 247
+      },
+      {
+        "family": "Hyundai Verna",
+        "count": 149
+      },
+      {
+        "family": "Hyundai Grand",
+        "count": 129
+      },
+      {
+        "family": "Hyundai i10",
+        "count": 110
+      },
+      {
+        "family": "Hyundai Santro",
+        "count": 108
+      },
+      {
+        "family": "Hyundai EON",
+        "count": 98
+      },
+      {
+        "family": "Hyundai Xcent",
+        "count": 65
+      },
+      {
+        "family": "Hyundai Creta",
+        "count": 64
+      }
+    ],
+    "Mahindra": [
+      {
+        "family": "Mahindra Bolero",
+        "count": 156
+      },
+      {
+        "family": "Mahindra Scorpio",
+        "count": 128
+      },
+      {
+        "family": "Mahindra XUV500",
+        "count": 111
+      },
+      {
+        "family": "Mahindra TUV",
+        "count": 43
+      },
+      {
+        "family": "Mahindra Xylo",
+        "count": 42
+      },
+      {
+        "family": "Mahindra KUV",
+        "count": 40
+      },
+      {
+        "family": "Mahindra Verito",
+        "count": 22
+      },
+      {
+        "family": "Mahindra Thar",
+        "count": 18
+      }
+    ],
+    "Tata": [
+      {
+        "family": "Tata Indica",
+        "count": 120
+      },
+      {
+        "family": "Tata Indigo",
+        "count": 100
+      },
+      {
+        "family": "Tata Tiago",
+        "count": 52
+      },
+      {
+        "family": "Tata Manza",
+        "count": 40
+      },
+      {
+        "family": "Tata Zest",
+        "count": 35
+      },
+      {
+        "family": "Tata New",
+        "count": 34
+      },
+      {
+        "family": "Tata Safari",
+        "count": 29
+      },
+      {
+        "family": "Tata Nexon",
+        "count": 26
+      }
+    ],
+    "Toyota": [
+      {
+        "family": "Toyota Innova",
+        "count": 160
+      },
+      {
+        "family": "Toyota Etios",
+        "count": 69
+      },
+      {
+        "family": "Toyota Fortuner",
+        "count": 31
+      },
+      {
+        "family": "Toyota Corolla",
+        "count": 25
+      },
+      {
+        "family": "Toyota Qualis",
+        "count": 6
+      },
+      {
+        "family": "Toyota Platinum",
+        "count": 5
+      },
+      {
+        "family": "Toyota Camry",
+        "count": 4
+      },
+      {
+        "family": "Toyota Yaris",
+        "count": 4
+      }
+    ],
+    "Ford": [
+      {
+        "family": "Ford Figo",
+        "count": 135
+      },
+      {
+        "family": "Ford EcoSport",
+        "count": 61
+      },
+      {
+        "family": "Ford Fiesta",
+        "count": 53
+      },
+      {
+        "family": "Ford Ecosport",
+        "count": 13
+      },
+      {
+        "family": "Ford Endeavour",
+        "count": 12
+      },
+      {
+        "family": "Ford Freestyle",
+        "count": 10
+      },
+      {
+        "family": "Ford Ikon",
+        "count": 8
+      },
+      {
+        "family": "Ford Classic",
+        "count": 7
+      }
+    ],
+    "Honda": [
+      {
+        "family": "Honda City",
+        "count": 141
+      },
+      {
+        "family": "Honda Amaze",
+        "count": 53
+      },
+      {
+        "family": "Honda Jazz",
+        "count": 29
+      },
+      {
+        "family": "Honda WR-V",
+        "count": 18
+      },
+      {
+        "family": "Honda Brio",
+        "count": 18
+      },
+      {
+        "family": "Honda Civic",
+        "count": 12
+      },
+      {
+        "family": "Honda CR-V",
+        "count": 11
+      },
+      {
+        "family": "Honda Mobilio",
+        "count": 9
+      }
+    ],
+    "Chevrolet": [
+      {
+        "family": "Chevrolet Beat",
+        "count": 52
+      },
+      {
+        "family": "Chevrolet Spark",
+        "count": 39
+      },
+      {
+        "family": "Chevrolet Tavera",
+        "count": 23
+      },
+      {
+        "family": "Chevrolet Sail",
+        "count": 22
+      },
+      {
+        "family": "Chevrolet Enjoy",
+        "count": 19
+      },
+      {
+        "family": "Chevrolet Cruze",
+        "count": 12
+      },
+      {
+        "family": "Chevrolet Optra",
+        "count": 11
+      },
+      {
+        "family": "Chevrolet Aveo",
+        "count": 5
+      }
+    ],
+    "Renault": [
+      {
+        "family": "Renault KWID",
+        "count": 82
+      },
+      {
+        "family": "Renault Duster",
+        "count": 59
+      },
+      {
+        "family": "Renault Lodgy",
+        "count": 10
+      },
+      {
+        "family": "Renault Pulse",
+        "count": 8
+      },
+      {
+        "family": "Renault Triber",
+        "count": 5
+      },
+      {
+        "family": "Renault Fluence",
+        "count": 3
+      },
+      {
+        "family": "Renault Captur",
+        "count": 2
+      },
+      {
+        "family": "Renault Koleos",
+        "count": 1
+      }
+    ],
+    "Volkswagen": [
+      {
+        "family": "Volkswagen Polo",
+        "count": 68
+      },
+      {
+        "family": "Volkswagen Vento",
+        "count": 46
+      },
+      {
+        "family": "Volkswagen Ameo",
+        "count": 22
+      },
+      {
+        "family": "Volkswagen Jetta",
+        "count": 9
+      },
+      {
+        "family": "Volkswagen Passat",
+        "count": 4
+      },
+      {
+        "family": "Volkswagen CrossPolo",
+        "count": 2
+      },
+      {
+        "family": "Volkswagen GTI",
+        "count": 1
+      },
+      {
+        "family": "Volkswagen Multivan",
+        "count": 1
+      }
+    ]
+  }
+}
